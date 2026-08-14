@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files — never commit secrets.
+# The committed dist/ build and server only read PORT; keep .env local.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime artifacts
+*.pid
+*.pid.lock

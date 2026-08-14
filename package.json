@@ -1,0 +1,29 @@
+{
+  "name": "nulls-brawl-modification-portal",
+  "version": "0.6.0",
+  "description": "Documentation portal and developer tools for creating Null's Brawl modifications: mod format reference, JSON schemas, code examples, and a live CSV explorer.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/verify-build.mjs",
+    "check": "node scripts/verify-build.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "nulls-brawl",
+    "brawl-stars",
+    "mods",
+    "modding",
+    "documentation",
+    "json-schema",
+    "csv"
+  ],
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
